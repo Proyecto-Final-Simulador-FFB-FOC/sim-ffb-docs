@@ -1,0 +1,71 @@
+% ======================================================================
+% Plantilla de Informe Técnico / Documento Académico - UTN FRA / LSE
+% ======================================================================
+\documentclass[DOC]{UTNLSE}
+
+% Rutas para búsqueda de figuras y gráficos
+\graphicspath{{images/}{./}}
+
+% ----------------------------------------------------------------------
+% METADATOS DEL DOCUMENTO (Opción [RT])
+% ----------------------------------------------------------------------
+% \titleES{Título del Informe o Trabajo Práctico}
+% \subtitleES{Subtítulo o Descripción Breve} % Opcional
+% \titleEN{English Title of the Report or Technical Paper}
+% \subtitleEN{Optional English Subtitle}
+
+% % Autores: \addauthor{Nombre}{Apellido}{Institución / Cátedra}{ORCID o Enlace}[email]
+% \addauthor{Nombre}{Apellido}{Universidad Tecnológica Nacional - FRA}{https://orcid.org/0000-0000-0000-0000}[autor@frba.utn.edu.ar]
+
+% % Resumen / Abstract y Palabras Clave
+% \resumenES{Breve resumen del trabajo (100 a 200 palabras). Incluir objetivos, metodología aplicada, resultados destacados y conclusiones principales.}
+% \keywordsES{palabra clave 1; palabra clave 2; palabra clave 3}
+
+% \resumenEN{Brief summary of the document in English covering objectives, methodology, main findings, and conclusions.}
+% \keywordsEN{keyword 1; keyword 2; keyword 3}
+
+% ----------------------------------------------------------------------
+% METADATOS DEL DOCUMENTO (Opción [DOC] - Descomentar si se usa \documentclass[DOC]{UTNLSE})
+% ----------------------------------------------------------------------
+\title{Diseño e Implementación de un Sistema de Force Feedback para Simulación de Conducción}
+\addauthor{Lautaro Adrián}{Curtale}
+\addauthor{Pablo Sebastian}{Gomez}
+\addauthor{Alexis de la Cruz}{Hernandez}
+\addauthor{Agustin Norberto}{Larrauri}
+\course{Proyecto Final 2026}
+\coverimage{logo-universidad2.png}
+% \LSE
+
+% ======================================================================
+% CUERPO DEL DOCUMENTO
+% ======================================================================
+\begin{document}
+
+\section{Introducción}
+El presente proyecto busca enfocarse en el desarrollo de un  control para motores BLDC, debido a los beneficios respecto a los motores DC con escobillas, tales como menor desgaste mecánico, menor mantenimiento, una mayor versatilidad frente al control y mayor densidad de potencia. Esta densidad de potencia superior nos permite la utilización de un sistema acoplado al eje de forma directa o con una reducción mínima (Quasi Direct-Drive).
+
+La utilización del sistema de control avanzado, como lo es el FOC, gracias a la utilización de BLDC, garantiza un sistema donde la variable principal a controlar es el torque, ofreciendo una mayor fidelidad en la respuesta al usuario.
+
+Esta selección de componentes y sistemas admite una diversidad de aplicaciones, las cuales requieren en su mayoría una gran integración mecánica al sistema a trabajar, por esta razón se decidió utilizar un sistema en el cual la realimentación mecánica se obtenga por medio de un simulador.
+
+En el mundo de los deportes electrónicos (esports) y los aficionados de automóviles, existe un mercado especializado en la simulación de conducción para jugadores profesionales y para pilotos que desean entrenar y ensayar para carreras reales en sesiones virtuales, aumentando los tiempos de entrenamiento y reduciendo los costos y riesgos de operación. Por estos motivos, existe una amplia gama de volantes, dependiendo las características técnicas de los mismos y la posibilidad de configurarlos para una correcta representación de la realidad.
+
+% ======================================================================
+% Desarrollo y metodología
+% ======================================================================
+\input{desarrollo.tex}
+
+% ======================================================================
+% BIBLIOGRAFÍA EMBEBIDA
+% ======================================================================
+\begin{thebibliography}{99}
+
+% \bibitem{ref_ejemplo1}
+% A. S. Sedra y K. C. Smith, \emph{Microelectronic Circuits}, 7ma ed. Oxford University Press, 2015.
+
+% \bibitem{datasheet_ejemplo}
+% Texas Instruments, \emph{LM317 3-Terminal Adjustable Regulator}, Datasheet SLVS044X, 2020. [Disponible en carpeta \texttt{references/}].
+
+\end{thebibliography}
+
+\end{document}

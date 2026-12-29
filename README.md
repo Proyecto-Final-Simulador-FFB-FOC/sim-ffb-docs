@@ -1,19 +1,12 @@
-# 📦 [Nombre del repositorio]
+# Documentacion e informes del proyecto
 
 > Breve descripción del proyecto o componente que vive en este repositorio.
 
 ---
 
-## 🚀 Primeros pasos
+## 📝 Notas del repositorio
 
-### Cómo usar este template
-
-Este repositorio fue creado a partir del template de la organización [utn-fra-lse](https://github.com/utn-fra-lse). Al crear un repo nuevo desde el template, asegurate de:
-
-1. **Cambiar el nombre y descripción** del repositorio desde *Settings → General*
-2. **Actualizar este README** — reemplazá el título, descripción y secciones que no apliquen
-3. **Configurar los branch rulesets** si no se aplicaron automáticamente desde la organización (ver sección de flujo de trabajo)
-4. **Asignar el repositorio al proyecto** de GitHub Projects de la organización si corresponde
+> Agregá acá cualquier información específica del proyecto: dependencias necesarias, cómo correr el proyecto localmente, contexto relevante, etc.
 
 ---
 
@@ -39,7 +32,7 @@ docs/lo-que-se-documenta
 ## 🔄 Flujo de trabajo
 
 ```
-[rama feature] → PR → [develop] → PR (aprobación docente) → [main]
+[rama feature] → PR → [develop] → PR → [main]
 ```
 
 1. Creá tu rama desde `develop`:
@@ -55,9 +48,9 @@ docs/lo-que-se-documenta
    ```
 
 3. Abrí una **Pull Request** hacia `develop` cuando terminés
-4. Una vez integrado en `develop` y validado, un docente abre la PR hacia `main`
+4. Una vez integrado en `develop` y validado, abrir PR hacia `main` unicamente en versiones parciales.
 
-> ⚠️ **Nunca pushear directamente a `main` ni a `develop`.** Siempre trabajar desde ramas propias y abrir PR.
+> ⚠️ **Nunca pushear directamente a `main`.** Siempre trabajar desde ramas propias y abrir PR.
 
 ---
 
@@ -75,23 +68,4 @@ Usamos una convención simple basada en prefijos:
 
 ---
 
-## 👥 Equipo
-
-| Rol | Responsabilidades en GitHub |
-|-----|-----------------------------|
-| **Docentes** | Aprueban PRs hacia `main`, administran la organización |
-| **Becarios** | Crean ramas, abren PRs hacia `develop`, participan en revisiones |
-
----
-
 ## 🔗 Recursos
-
-- [Organización en GitHub](https://github.com/utn-fra-lse)
-- [Tablero del laboratorio (GitHub Projects)](https://github.com/orgs/utn-fra-lse/projects/2)
-- [Repositorio de gestión operativa](https://github.com/utn-fra-lse/gestion) *(issues, documentación, inventario)*
-
----
-
-## 📝 Notas adicionales
-
-> Agregá acá cualquier información específica del proyecto: dependencias necesarias, cómo correr el proyecto localmente, contexto relevante, etc.

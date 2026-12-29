@@ -1,0 +1,38 @@
+\section{Desarrollo y Metodología}
+
+\subsection{Calculo de potencia y disipadores}
+Para el cálculo del disipador de los MOSFETs de potencia IRF3205, se utilizó los siguientes parámetros para determinar la potencia disipada por cada MOSFET:
+
+\begin{itemize}
+    \item $V_{CC} = 24V$
+    \item $I_{fase(rms)} = 7A$
+    \item $f_{SW} = 16kHz \rightarrow T_{SW} = 62.5\mu s$
+    \item $t_{on} = t_{off} = 115ns$
+    \item $R_{DS(on)} = 8 m\Omega$
+    \item $R_{thJC} = 0.75 ^\circ C/W$
+    \item $R_{thJA} = 62 ^\circ C/W$
+\end{itemize}
+
+\begin{equation}
+    P_{cond} = \frac{1}{2}I_{fase(rms)}^2 \cdot R_{DS(on)} = 196mW
+    \label{eq:conduccion}
+\end{equation}
+
+\begin{equation}
+    P_{cond} = V_{CC} \cdot I_{fase(rms)} \cdot \frac{t_{on} + t_{off}}{2} \cdot f_{SW} = 310mW
+    \label{eq:conmutacion}
+\end{equation}
+
+
+
+
+Resultando en una potencia de conduccion (Ec. \ref{eq:conduccion}) de 196mW y una potencia de conmutación (Ec. \ref{eq:conmutacion}) de 310mW, obteniendo una potencia total disipada por cada MOSFET de 506mW.
+
+
+
+Entonces, la temperatura de juntura del MOSFET se calcula a $T_A = 45 ^\circ C$:
+
+\begin{equation}
+    T_J = T_A + P_{total} \cdot R_{thJA} = 45^\circ C + 506mW \cdot 62^\circ C/W = 76.4 ^\circ C
+    \label{eq:temp_juntura}
+\end{equation}

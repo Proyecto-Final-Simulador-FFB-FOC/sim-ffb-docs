@@ -97,3 +97,49 @@ temp/
 *.pem
 *.key
 secrets/
+
+# ============================================================
+# Kicad
+# ============================================================
+*-backups
+*.zip
+*.lck
+_autosave-*
+
+# ============================================================
+# Latex
+# ============================================================
+*.csv
+*.xlsx
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.brf
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.loa
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.vrb
+*.dvi
+*.xdv
+
+# Build directories
+build/
+.build/
+out/
+dist/
+
